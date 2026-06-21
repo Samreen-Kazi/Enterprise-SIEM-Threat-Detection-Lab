@@ -1,0 +1,2 @@
+index=sysmon powershell
+| table _time host Image CommandLine User ParentImage

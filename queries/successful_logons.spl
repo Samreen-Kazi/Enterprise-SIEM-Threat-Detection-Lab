@@ -1,0 +1,2 @@
+index=wineventlog EventCode=4624
+| table _time host Account_Name Account_Domain Logon_Type

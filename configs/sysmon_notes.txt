@@ -1,0 +1,6 @@
+Sysmon was installed on the Windows 11 endpoint using:
+
+Sysmon64.exe -accepteula -i sysmonconfig-export.xml
+
+The Sysmon configuration file used in the lab was named sysmonconfig-export.xml.
+The XML file is not included here unless you choose to add your exact downloaded config.

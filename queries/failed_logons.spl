@@ -1,0 +1,2 @@
+index=wineventlog EventCode=4625
+| table _time Account_Name Source_Network_Address Failure_Reason Logon_Type
